@@ -93,3 +93,6 @@ type StudentRow = {
 - ❌ No `any`, `as any`, or `@ts-ignore`
 - ✅ `npm run typecheck` must show zero errors
 - ✅ `npm test` must show zero failures# TypeScript-Assessment
+
+Loom Video Link 
+https://www.loom.com/share/c1e88fdb03204120a12a18a5b4c534f6
